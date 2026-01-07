@@ -1,0 +1,9 @@
+Link Expo (LAN): exp://192.168.1.5:19000
+
+QR (Google Charts): https://chart.googleapis.com/chart?chs=400x400&cht=qr&chl=exp%3A%2F%2F192.168.1.5%3A19000
+
+Para usar:
+1) No PC, rode `npm start` ou `expo start --lan` no diretório do projeto.
+2) No telemóvel, abra o app Expo Go e escaneie o QR link acima.
+
+Se o telemóvel não estiver na mesma rede, eu posso tentar iniciar em `--tunnel` ou gerar um QR público (precisa permitir conexões de saída).
