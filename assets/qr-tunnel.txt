@@ -1,7 +1,7 @@
 Pronto — inicie o --tunnel, capturei a URL e salvei os links/QRs.
 
 Arquivo com os detalhes: qr-tunnel.txt
-URL pública (HTTPS): https://0tyxrqu-anonymous-8081.exp.direct
-QR (HTTPS): https://chart.googleapis.com/chart?chs=400x400&cht=qr&chl=https%3A%2F%2F0tyxrqu-anonymous-8081.exp.direct
-URI (dev client): exp+financetrackerapp://expo-development-client/?url=https%3A%2F%2F0tyxrqu-anonymous-8081.exp.direct
-QR (dev client URI): https://chart.googleapis.com/chart?chs=400x400&cht=qr&chl=exp%2Bfinancetrackerapp%3A%2F%2Fexpo-development-client%2F%3Furl%3Dhttps%253A%252F%252F0tyxrqu-anonymous-8081.exp.direct
+URL pública (HTTPS): https://0tyxrqu-anonymous-8084.exp.direct
+QR (HTTPS): https://chart.googleapis.com/chart?chs=400x400&cht=qr&chl=https%3A%2F%2F0tyxrqu-anonymous-8084.exp.direct
+URI (dev client): exp+virtual-assistant://expo-development-client/?url=https%3A%2F%2F0tyxrqu-anonymous-8084.exp.direct
+QR (dev client URI): https://chart.googleapis.com/chart?chs=400x400&cht=qr&chl=exp%2Bvirtual-assistant%3A%2F%2Fexpo-development-client%2F%3Furl%3Dhttps%253A%252F%252F0tyxrqu-anonymous-8084.exp.direct
